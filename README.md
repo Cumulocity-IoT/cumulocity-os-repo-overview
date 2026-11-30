@@ -5,7 +5,7 @@ Cumulocity IoT Open-Source Repository Overview
 
 This Repository generates on a daily basis a table of all open-source repositories for Cumulocity-IoT. It should give a brief overview of all available IoT open-source repositories for Cumulocity IoT including additional content at TechCommunity.
 
-Number of Open-Source Repos: **676**
+Number of Open-Source Repos: **679**
 
 
 
@@ -23,6 +23,12 @@ https://cumulocity-iot.github.io/cumulocity-os-repo-overview/
 # 10 Newest Repositories
 
 
+[apamahembram84/apama-tailoring-](https://github.com/apamahembram84/apama-tailoring-)
+
+[apamahembram84/apama-tailoring](https://github.com/apamahembram84/apama-tailoring)
+
+[apamahembram84/apama-tailoring-website](https://github.com/apamahembram84/apama-tailoring-website)
+
 [TBayrem/iot-plattformevaluation-cumulocity](https://github.com/TBayrem/iot-plattformevaluation-cumulocity)
 
 [thngbk/driftmind-for-cumulocity](https://github.com/thngbk/driftmind-for-cumulocity)
@@ -36,9 +42,3 @@ https://cumulocity-iot.github.io/cumulocity-os-repo-overview/
 [schplitt/fake-c8y](https://github.com/schplitt/fake-c8y)
 
 [Cumulocity-IoT/c8y-ui-agent](https://github.com/Cumulocity-IoT/c8y-ui-agent)
-
-[Abhigna23/apamav](https://github.com/Abhigna23/apamav)
-
-[maynamepadric/apamarker](https://github.com/maynamepadric/apamarker)
-
-[Cumulocity-IoT/n8n-nodes-cumulocity](https://github.com/Cumulocity-IoT/n8n-nodes-cumulocity)
