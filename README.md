@@ -3,7 +3,7 @@ Cumulocity IoT Open-Source Repository Overview
 
 This Repository generates on a daily basis a table of all open-source repositories for Cumulocity-IoT. It should give a brief overview of all available IoT open-source repositories for Cumulocity IoT including additional content at TechCommunity.
 
-Number of Open-Source Repos: **682**
+Number of Open-Source Repos: **683**
 
 
 
@@ -20,6 +20,8 @@ https://cumulocity-iot.github.io/cumulocity-os-repo-overview/
 
 # 10 Newest Repositories
 
+
+[switschel/cumulocity-home-assistant-integration](https://github.com/switschel/cumulocity-home-assistant-integration)
 
 [mstoffel-sag/c8y-machine-twin-3d-widget](https://github.com/mstoffel-sag/c8y-machine-twin-3d-widget)
 
@@ -38,5 +40,3 @@ https://cumulocity-iot.github.io/cumulocity-os-repo-overview/
 [thngbk/driftmind-for-cumulocity](https://github.com/thngbk/driftmind-for-cumulocity)
 
 [sfekadu/c8y-stram-analytics-template](https://github.com/sfekadu/c8y-stram-analytics-template)
-
-[reubenmiller/c8y-tenant-sync](https://github.com/reubenmiller/c8y-tenant-sync)
