@@ -23,7 +23,7 @@ https://cumulocity-iot.github.io/cumulocity-os-repo-overview/
 
 [mstoffel-sag/c8y-software-hub](https://github.com/mstoffel-sag/c8y-software-hub)
 
-[Cumulocity-IoT/cumulocity-home-assistant-integration](https://github.com/Cumulocity-IoT/cumulocity-home-assistant-integration)
+[switschel/cumulocity-home-assistant-integration](https://github.com/switschel/cumulocity-home-assistant-integration)
 
 [mstoffel-sag/c8y-machine-twin-3d-widget](https://github.com/mstoffel-sag/c8y-machine-twin-3d-widget)
 
